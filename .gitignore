@@ -1,0 +1,10 @@
+releves/
+firmware/
+ios/*.xcodeproj/
+ios/*.xcworkspace/
+ios/Pods/
+ios/build/
+*.ipa
+.DS_Store
+xcuserdata/
+DerivedData/
